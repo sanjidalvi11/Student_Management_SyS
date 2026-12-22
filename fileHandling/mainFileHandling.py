@@ -1,5 +1,5 @@
-from utlisfile import lodeStudentFileTojsonFile, saveStudentToJsonFile, json
-File_path='./fileHandLing/studentFile.json'   
+from utilsfile import lodeStudentFileTojsonFile, saveStudentToJsonFile, json
+File_path='./fileHandling/studentFile.json'   
 
 def saveAndLode(racode):
      racod = lodeStudentFileTojsonFile(File_pat=File_path)  # Load existing students

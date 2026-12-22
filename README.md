@@ -45,13 +45,19 @@ The project follows modular programming principles and uses only Python standard
 Student_Management_SyS/
 ├── main.py
 ├── StudentManagementSys/
-│   └── StudentManage.py
+│   ├── __init__.py
+│   └── S_M_S_HandleFile.py
 ├── student/
-│   └── Student.py
-├── fileHandLing/
-│   └── S_M_S_HandileFile.py
-├── utlisfile/
-│   └── utlis.py
+│   ├── __init__.py
+│   └── student_class.py
+├── fileHandling/
+│   ├── __init__.py
+│   ├── mainFileHandling.py
+│   └── studentFile.json
+├── utilsfile/
+│   ├── __init__.py
+│   └── Helper_function.py
+├── .gitignore
 └── README.md
 ```
 
@@ -93,7 +99,7 @@ python main.py
 
 ## 📦 Data Storage
 
-Student data is stored in a JSON file, which is automatically created if it does not exist.
+Student data is stored in `fileHandling/studentFile.json`, which is automatically created if it does not exist.
 
 ---
 

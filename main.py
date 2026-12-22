@@ -1,5 +1,5 @@
 from StudentManagementSys import S_M_S
-from utlisfile import IntValuchacker,StrValuChaker,inputEmailChacker
+from utilsfile import IntValuchacker,StrValuChaker,inputEmailChacker
 # =========================
 # Initialize Student Management System
 # =========================

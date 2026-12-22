@@ -1,8 +1,8 @@
 from student import student_class
-from fileHandLing import saveAndLode,searchStudent,RemoveStudent
-from fileHandLing import DuplicateRollNumbersFind,displaystudent
-from utlisfile import print_table,print_tablesingle
-# File_pat='./fileHandLing/studentFile.json'
+from fileHandling import saveAndLode,searchStudent,RemoveStudent
+from fileHandling import DuplicateRollNumbersFind,displaystudent
+from utilsfile import print_table,print_tablesingle
+# File_pat='./fileHandling/studentFile.json'
 class S_M_S:
     def __init__(self):
         pass  # Initialize class
